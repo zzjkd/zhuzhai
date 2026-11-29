@@ -18,14 +18,18 @@ proxies:
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 89.167.80.209
+  server: 2.27.122.255
   port: 443
   udp: true
   type: vless
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
+  flow: xtls-rprx-vision
   tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
+    short-id: d52d3ecf49447c2a
+  servername: sun9-37.userapi.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
