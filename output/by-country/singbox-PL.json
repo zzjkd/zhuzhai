@@ -6,16 +6,19 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe",
-      "server": "144.31.171.20",
+      "server": "144.31.171.1",
       "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -23,27 +26,15 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe",
-      "server": "89.40.1.66",
+      "server": "151.115.101.137",
       "server_port": 443,
-      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
+      "password": "2t19P7BWJYGjA-e6JWJre37YC4REvxuS",
       "tls": {
         "enabled": true,
-        "server_name": "4f008dg.pl9.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo",
-          "short_id": "5a315c38f545398e"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "c93d46252fef"
+        "server_name": "static.24ip.me",
+        "insecure": false
       }
     },
     {
