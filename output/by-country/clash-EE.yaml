@@ -16,9 +16,9 @@ proxies:
     public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
     short-id: 83ccdf1a74af46f1
   servername: 6afe6ft.ee1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  server: 199.181.197.1
+  server: 216.24.57.1
   port: 2095
   udp: true
   type: vless
