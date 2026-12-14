@@ -5,25 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: 185.135.86.175
-  port: 9086
+  server: 104.165.205.42
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: media.leadsyn.space
+  server: 195.123.213.28
   port: 443
   udp: true
   type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-    short-id: 4523f6666f8f0588
-  servername: media.leadsyn.space
-  client-fingerprint: firefox
+    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
+    short-id: 5c256336e3b673fa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

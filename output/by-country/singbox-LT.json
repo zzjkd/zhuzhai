@@ -6,21 +6,17 @@
     {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "78.159.246.34",
+      "server": "88.216.127.89",
       "server_port": 443,
-      "uuid": "0b110f66-791c-4cf3-8c7b-a47bec212848",
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lts.xanka.best",
+        "server_name": "app.streamru19.net",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs",
-          "short_id": "d9128e746fe61e20"
         }
       }
     },
