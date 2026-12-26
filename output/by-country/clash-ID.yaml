@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  server: 87.229.48.16
+  server: 87.229.48.7
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  server: 87.229.48.7
+  server: 87.229.48.16
   port: 52014
   udp: true
   type: vless
@@ -36,9 +36,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   udp: true
   type: vmess
@@ -60,7 +60,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 06 - xiaohe
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   udp: true
   type: vmess

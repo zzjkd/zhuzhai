@@ -6,12 +6,12 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.21.0.1",
+      "server": "104.16.231.132",
       "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,9 +20,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/tyxyws",
+        "path": "/AXiiovrXQp",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
         }
       }
     },
