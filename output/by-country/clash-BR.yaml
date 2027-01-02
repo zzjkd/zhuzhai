@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
-  server: 151.244.213.8
+  server: 103.88.232.55
   port: 1270
   udp: true
   type: vmess
@@ -45,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  server: 103.88.232.55
+  server: 151.244.213.8
   port: 1270
   udp: true
   type: vmess
