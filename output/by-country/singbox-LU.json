@@ -35,19 +35,6 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe",
-      "server": "158.173.198.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe",
       "server": "158.173.198.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -59,25 +46,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe",
-      "server": "104.21.71.115",
-      "server_port": 443,
-      "password": "Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q",
-      "tls": {
-        "enabled": true,
-        "server_name": "libredhistoirechinois.nl.eu.org",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tjwsLhx0SFASG4l9FERJ1g",
-        "headers": {
-          "Host": "libredhistoirechinois.nl.eu.org"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -85,9 +53,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe",
         "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
         "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe"
+        "🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe"
       ]
     },
     {
@@ -97,9 +63,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe",
         "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
         "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe",
-        "🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe"
+        "🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
